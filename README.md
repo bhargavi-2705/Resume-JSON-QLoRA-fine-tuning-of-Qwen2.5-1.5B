@@ -8,7 +8,7 @@ Fine-tunes a small open model to turn resume text into a fixed JSON schema, and 
  "experience": [{"company": "...", "title": "..."}]}
 ```
 
-**Read this first: what this project is and isn't.** The training text is *rendered from structured JSON* (the source dataset has no raw resume text) and the dataset is ~97% synthetic. Scores on the synthetic test sets are therefore near-ceiling and say little about real-world resume parsing. The more meaningful number is the small held-out set of anonymized real records (section 4). This is a fine-tuning and evaluation exercise, not a production resume parser. See [Limitations](#6-limitations).
+**Read this first: what this project is and isn't.** The training text is *rendered from structured JSON* (the source dataset has no raw resume text) and the dataset is ~97% synthetic. Scores on the synthetic test sets are therefore near-ceiling and say little about real-world resume parsing. The more meaningful number is the small held-out set of anonymized real records (section 4). This is a fine-tuning and evaluation exercise, not a production resume parser.
 
 ---
 
